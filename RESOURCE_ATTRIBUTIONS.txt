@@ -12,3 +12,11 @@ RESOURCE ATTRIBUTIONS AND LICENSES
      * Valid worldwide.
      * Modifications and derivative works are permitted.
      * Requires visible attribution.
+
+2. Incorporated source code: WinVi (Status bar)
+   - Component / Scope: Portions of the source code corresponding to the status bar.
+   - Original project: WinVi
+   - Official links:
+     * Website: https://www.winvi.de/en/
+     * Repository: https://github.com/FigBug/WinVi
+   - Original project license: GNU General Public License (GPL).
