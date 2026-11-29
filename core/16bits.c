@@ -4,7 +4,7 @@
   Copyright (C) 2026 Juan Manuel Mar Hdz / Scryvano & contributors.
   Licensed under GPL-3.0, see the license file on the root project structure for more information.
   
-  This file contains portions derived from and reimplemented based onthe osFree "Notepad" project:
+  This file contains portions derived from and reimplemented based on the osFree "Notepad" project:
   https://github.com/osfree-project/notepad/blob/main/main.c
  
   The original osFree Notepad source is licensed under the GNU Lesser General Public License 

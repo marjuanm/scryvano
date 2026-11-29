@@ -1,0 +1,14 @@
+RESOURCE ATTRIBUTIONS AND LICENSES
+====================================
+
+1. Icon: "feather" (Writing pen)
+   - Source / Link: https://www.flaticon.es/icono-gratis/pluma_11073685?term=pluma+de+escribir&page=1&position=2&origin=search&related_id=11073685
+   - Provider: Flaticon
+   - License: Flaticon License (Free for personal and commercial use with attribution).
+   - Summary of terms:
+     * Use permitted in personal and commercial projects.
+     * Use permitted in digital and printed media.
+     * Valid indefinitely and in perpetuity.
+     * Valid worldwide.
+     * Modifications and derivative works are permitted.
+     * Requires visible attribution.
