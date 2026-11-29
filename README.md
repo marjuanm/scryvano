@@ -14,7 +14,7 @@ The project is currently in an early stage and offers a minimally functional int
 
 It has been successfully tested on Windows 3.1, Windows 95/ME, and other compatible environments (see the <a href="https://software.webxpress.top/projects/scryvano/wiki/installation/#running" target="_blank">project wiki</a> for details). You can track the project's overall progress on our <a href="https://software.webxpress.top/projects/scryvano/roadmap/" target="_blank">roadmap</a>.
 
-# 🚀 Updates for the latest version (0.1.7):
+# 🚀 Updates for the latest version (0.1.7.1):
 
 Due to an excessive workload, I have put this project on hold; it's not dead, but rather paused while I finish other pending tasks. For now, I have only completed the missing icon sets for the 32-bit version. Additionally, a license file for third-party resources has been included to ensure proper compliance with the licensing requirements for the application's graphics and other components.
 
