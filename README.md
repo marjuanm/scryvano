@@ -16,7 +16,7 @@ It has been successfully tested on Windows 3.1, Windows 95/ME, and other compati
 
 # 🚀 Updates for the latest version (0.1.7):
 
-Due to an excessive workload, I have put this project on hold; it is not dead, but rather paused while I finish other pending tasks. For now, I have only completed the missing icon sets for the 32-bit version. Additionally, a license file for third-party resources has been included to ensure proper compliance with the licensing requirements for the application's graphics and other components.
+Due to an excessive workload, I have put this project on hold; it's not dead, but rather paused while I finish other pending tasks. For now, I have only completed the missing icon sets for the 32-bit version. Additionally, a license file for third-party resources has been included to ensure proper compliance with the licensing requirements for the application's graphics and other components.
 
 Scryvano is currently being developed to include a status bar inspired by the WinVi source code.<br>
 <a href="https://www.winvi.de/en/" target="_blank">Oficial WinVi website</a> - <a href="https://github.com/FigBug/WinVi" target="_blank">Github's repository</a>
